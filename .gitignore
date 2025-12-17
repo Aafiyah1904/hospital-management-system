@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Virtual environment
+venv/
+env/
+
+# Database (optional – see note below)
+hospital.db
+
+# OS files
+.DS_Store
+Thumbs.db
